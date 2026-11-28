@@ -1,17 +1,14 @@
 # basic options
 title: Steve's Blog
 author: Steve
-email: your-email@domain.com
-description: Steve's Blog
-twitter_username: jekyllrb
-github_username:  steve4010
+description: Steve's Blog - notes on Linux, web servers, and managing this site.
+url: "https://steve4010.github.io"
+github_username: steve4010
 
 # Build settings
 markdown: kramdown
 permalink: /blog/:year/:month/:day/:title
 
-# XML Sitemap
-
-gems:
-
-- jekyll-sitemap
+plugins:
+  - jekyll-sitemap
+  - jekyll-seo-tag
